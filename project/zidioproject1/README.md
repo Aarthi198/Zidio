@@ -149,6 +149,6 @@ GitHub → Repository → Settings → Collaborators → Add people
 
 ## 📌 Author
 
-**Nihil Kaarthikeyan**  
+**Aarthi**  
 Full-stack developer
 
